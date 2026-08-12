@@ -7,36 +7,38 @@
   <meta name="description" content="HoWz Studios is a creative space for telling stories through graphic design, photography, branding, and film. Based in Central New York, working worldwide." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <div class="hz-grain" aria-hidden="true"></div>
-  <div class="hz-cursor" aria-hidden="true"></div>
-  <div class="hz-cursor-dot" aria-hidden="true"></div>
+  <div class="hz-regmarks" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+  <div class="hz-loupe" aria-hidden="true"></div>
 
   <nav class="hz-nav">
     <div class="hz-wrap hz-nav__inner">
-      <a class="hz-brand" href="index.html">HoWz <em>Studios</em></a>
+      <a class="hz-brand" href="index.html">
+        <span class="hz-brand__mark">HoWz Studios</span>
+        <span class="hz-brand__roll">Central NY</span>
+      </a>
       <div class="hz-navlinks">
-        <div class="hz-navlinks__pill">
-          <a href="index.html" aria-current="page">Home</a>
+        <div class="hz-navlinks__list">
+          <a href="index.html" aria-current="page">Index</a>
           <a href="work.html">Work</a>
           <a href="studio.html">Studio</a>
         </div>
-        <a href="contact.html" class="hz-navlinks__cta">Start a Project</a>
+        <a href="contact.html" class="hz-navlinks__cta">Start a Job</a>
       </div>
       <button class="hz-menubtn" aria-expanded="false" aria-controls="hz-overlay">Menu</button>
     </div>
   </nav>
 
   <div class="hz-overlay" id="hz-overlay">
-    <button class="hz-overlay__close">Close ✕</button>
+    <button class="hz-overlay__close">Close</button>
     <div class="hz-overlay__links">
-      <a href="index.html">Home</a>
-      <a href="work.html">Work</a>
-      <a href="studio.html">Studio</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html">01<span>Index</span></a>
+      <a href="work.html">02<span>Work</span></a>
+      <a href="studio.html">03<span>Studio</span></a>
+      <a href="contact.html">04<span>Contact</span></a>
     </div>
     <div class="hz-overlay__foot">
       <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a>
@@ -48,116 +50,109 @@
 
   <main>
     <header class="hz-hero">
-      <div class="hz-hero__bg" aria-hidden="true">
-        <img src="assets/img/photography/bw-raised-hands.jpg" alt="">
+      <div class="hz-wrap">
+        <div class="hz-hero__top hz-rv">
+          <div>
+            <p class="hz-hero__eyebrow">Est. 2014 &middot; Central New York</p>
+            <h1 class="hz-hero__title">Design.<br>Photography.<br>Branding.<br>Film.</h1>
+          </div>
+          <div>
+            <p class="hz-hero__sub">HoWz Studios is a creative space for telling stories — one point of view, developed across every medium. This is the contact sheet: a working proof of what's on the roll right now.</p>
+            <div style="margin-top:22px">
+              <a class="hz-btn hz-btn--primary" href="contact.html">Start a Job <span class="hz-btn__arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="hz-hero__veil" aria-hidden="true"></div>
 
-      <div class="hz-wrap hz-hero__meta hz-rv">
-        <p>HoWz Studios works in graphic design, photography, branding, and film — one point of view, told across every medium.</p>
-        <p class="hz-hero__meta-right">Creative Space of Telling Stories</p>
-      </div>
-
-      <div class="hz-hero__center">
-        <p class="hz-hero__eyebrow">Est. 2014 &middot; Central New York</p>
-        <h1 class="hz-hero__title">
-          <span style="display:block">Creative space for</span>
-          <span style="display:block"><span class="hz-shine">telling stories.</span></span>
-        </h1>
-        <p class="hz-hero__sub">Design, photography, branding, and film for people and places worth paying attention to.</p>
-        <a class="hz-btn hz-btn--primary" href="contact.html">
-          Start a Project
-          <span class="hz-btn__arrow" aria-hidden="true">&rarr;</span>
-        </a>
-        <div class="hz-scroll-cue"><span>Scroll</span><span class="hz-scroll-cue__line" aria-hidden="true"></span></div>
+      <div class="hz-wrap" style="padding-bottom:0">
+        <div class="hz-hero__sheet hz-rv">
+          <a class="hz-frame hz-frame--hero" href="work.html?f=photography">
+            <img src="assets/img/photography/choir-red-robes.jpg" alt="Choir in red robes performing" loading="lazy">
+            <span class="hz-select is-shown" aria-hidden="true"></span>
+            <span class="hz-frame__num">014A</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/raised-hand-worship.jpg" alt="A worshipper with hand raised" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">015</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/portrait-orange-hat.jpg" alt="Portrait of a woman in an orange hat" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">016</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/child-profile-braids.jpg" alt="Profile portrait of a child with braids" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">017</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/mother-child-embrace.jpg" alt="A mother embracing a child" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">018</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/bw-raised-hands.jpg" alt="Black and white photo of worshippers with raised hands" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">019</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/graduates-color-stoles.jpg" alt="Two graduates in colorful stoles" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">020</span>
+          </a>
+          <a class="hz-frame" href="work.html?f=photography">
+            <img src="assets/img/photography/portrait-blue-glasses.jpg" alt="Portrait of a woman in blue" loading="lazy">
+            <span class="hz-select" aria-hidden="true"></span>
+            <span class="hz-frame__num">021</span>
+          </a>
+          <a class="hz-frame hz-frame--blank" href="work.html?f=cinema">
+            <span>Developing</span>
+            <span class="hz-frame__num">022</span>
+          </a>
+        </div>
+        <div class="hz-hero__slate">
+          <span>Client: <strong>HoWz Studios</strong></span>
+          <span>Format: <strong>35mm &middot; Digital</strong></span>
+          <span>Status: <strong>Open for Bookings</strong></span>
+          <a href="work.html" style="color:var(--cyan)">View Full Sheet &rarr;</a>
+        </div>
       </div>
     </header>
-
-    <div class="hz-ticker" aria-hidden="true">
-      <div class="hz-ticker__track">
-        <span>Design</span><span>Photography</span><span>Branding</span><span>Cinema</span><span>Storytelling</span>
-        <span>Design</span><span>Photography</span><span>Branding</span><span>Cinema</span><span>Storytelling</span>
-      </div>
-    </div>
-
-    <!-- SELECTED WORK -->
-    <section class="hz-section">
-      <div class="hz-wrap">
-        <div class="hz-section__head hz-rv">
-          <div>
-            <span class="hz-section__num">Selected Work</span>
-            <h2 class="hz-section__title">A few frames, <em>for now</em></h2>
-          </div>
-          <a class="hz-btn hz-btn--sm" href="work.html">See All Work &rarr;</a>
-        </div>
-        <div class="hz-workgrid hz-rv">
-          <a class="hz-work" href="work.html?f=photography">
-            <img src="assets/img/photography/portrait-orange-hat.jpg" alt="Portrait of a woman in an orange hat" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
-            <div class="hz-work__cap"><span>Photography</span><strong>Sunday Best</strong></div>
-          </a>
-          <a class="hz-work" href="work.html?f=photography">
-            <img src="assets/img/photography/choir-red-robes.jpg" alt="Choir in red robes performing" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
-            <div class="hz-work__cap"><span>Photography</span><strong>Robes &amp; Rhythm</strong></div>
-          </a>
-          <a class="hz-work" href="work.html?f=branding">
-            <div class="hz-work__cap" style="position:static;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:26px">
-              <span style="font-family:var(--mono);font-size:11px;color:var(--ink-faint)">04</span>
-              <div>
-                <span>Branding</span>
-                <strong style="font-size:22px">Femshol</strong>
-              </div>
-            </div>
-          </a>
-          <a class="hz-work" href="work.html?f=photography">
-            <img src="assets/img/photography/child-profile-braids.jpg" alt="Profile portrait of a child with braids" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
-            <div class="hz-work__cap"><span>Photography</span><strong>Golden Hour</strong></div>
-          </a>
-          <a class="hz-work" href="work.html?f=design">
-            <div class="hz-work__cap" style="position:static;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:26px">
-              <span style="font-family:var(--mono);font-size:11px;color:var(--ink-faint)">02</span>
-              <div>
-                <span>Graphic Design</span>
-                <strong style="font-size:22px">Omowunmi Foundation</strong>
-              </div>
-            </div>
-          </a>
-          <a class="hz-work" href="work.html?f=photography">
-            <img src="assets/img/photography/mother-child-embrace.jpg" alt="A mother embracing a child" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
-            <div class="hz-work__cap"><span>Photography</span><strong>Held</strong></div>
-          </a>
-        </div>
-      </div>
-    </section>
 
     <!-- MANIFESTO -->
     <section class="hz-section">
       <div class="hz-wrap">
         <div class="hz-split">
           <div class="hz-rv">
-            <div class="hz-split__label">Wealth &middot; Design &middot; Technology &middot; Photography</div>
-            <p class="hz-split__statement">It started with a DJ booth in a church in <em>Ilorin, Nigeria</em> — learning to read a room in real time.</p>
+            <div class="hz-split__label">Origin</div>
+            <p class="hz-split__statement">A DJ booth in a church in Ilorin, Nigeria taught the first lesson.</p>
           </div>
           <div class="hz-rv" style="transition-delay:.05s">
-            <p>That instinct didn't stay in the booth. It became a mixtape catalog, then a camera, then a design practice — flyers, logos, brand identities, and campaign work for foundations, fashion labels, and friends' businesses.</p>
-            <p>Now based in Central New York, HoWz Studios is the name for all of it: design, photography, branding, and film, plus WealthDJ's sound, under one roof.</p>
+            <p>Read the room. Build the energy. Never break what the room came for. That instinct became WealthDJ — a decade of mixtapes and a hundred collaborators — and it kept finding new mediums: a camera, because someone needed the moment kept; a design practice, because a flyer needed to say the right thing without a wasted word.</p>
+            <p>Now based in Central New York, HoWz Studios is the name for all of it — design, photography, branding, and film, plus WealthDJ's sound, under one roof.</p>
             <a class="hz-btn hz-btn--sm" href="studio.html">Read the Full Story &rarr;</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- STATS -->
-    <section class="hz-section" aria-label="By the numbers">
+    <!-- JOB TICKET -->
+    <section class="hz-section">
       <div class="hz-wrap">
-        <div class="hz-stats hz-rv">
-          <div class="hz-stat"><div class="hz-stat__label">Est.</div><div class="hz-stat__num">2014</div><div class="hz-stat__foot">One selector's booth becomes a full creative house</div></div>
-          <div class="hz-stat"><div class="hz-stat__label">Disciplines</div><div class="hz-stat__num">4</div><div class="hz-stat__foot">Design, Photography, Branding, Cinema</div></div>
-          <div class="hz-stat"><div class="hz-stat__label">Base</div><div class="hz-stat__num" style="font-size:22px">Central NY</div><div class="hz-stat__foot">Yelp-claimed photography practice</div></div>
-          <div class="hz-stat"><div class="hz-stat__label">Reach</div><div class="hz-stat__num" style="font-size:22px">Worldwide</div><div class="hz-stat__foot">Remote-friendly for design &amp; branding</div></div>
+        <div class="hz-section__head hz-rv">
+          <div>
+            <span class="hz-section__label">Job Ticket</span>
+            <h2 class="hz-section__title">On File</h2>
+          </div>
+        </div>
+        <div class="hz-ticket hz-rv">
+          <div class="hz-ticket__row"><span class="hz-ticket__key">Established</span><span class="hz-ticket__val">2014, under the WealthDJ name</span></div>
+          <div class="hz-ticket__row"><span class="hz-ticket__key">Disciplines</span><span class="hz-ticket__val">Graphic design, photography, branding, film</span></div>
+          <div class="hz-ticket__row"><span class="hz-ticket__key">Based</span><span class="hz-ticket__val">Central New York &middot; available to travel</span></div>
+          <div class="hz-ticket__row"><span class="hz-ticket__key">Photography</span><span class="hz-ticket__val">Yelp-claimed practice &middot; real estate, pet, portrait &amp; ceremony</span></div>
+          <div class="hz-ticket__row"><span class="hz-ticket__key">Elsewhere</span><span class="hz-ticket__val"><a href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">Behance</a> &middot; <a href="https://dribbble.com/tolaologunde" target="_blank" rel="noopener">Dribbble</a> &middot; <a href="https://howzstudios.mypixieset.com" target="_blank" rel="noopener">Pixieset</a> &middot; <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a></span></div>
         </div>
       </div>
     </section>
@@ -166,11 +161,11 @@
     <section class="hz-section" style="border-bottom:none">
       <div class="hz-wrap">
         <div class="hz-panel hz-rv">
-          <span class="hz-section__num">Let's Build It</span>
-          <h2>Have a story worth <em>telling right?</em></h2>
+          <span class="hz-section__label">Let's Build It</span>
+          <h2>Have a Story Worth Telling?</h2>
           <p>Design, branding, photography, film, or a WealthDJ date — one inbox for the whole house, and every reply gets a real answer.</p>
-          <div style="display:flex;gap:12px;flex-wrap:wrap">
-            <a class="hz-btn hz-btn--primary" href="contact.html">Start a Project</a>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="hz-btn hz-btn--primary" href="contact.html">Start a Job</a>
             <a class="hz-btn" href="mailto:howzstd@gmail.com">howzstd@gmail.com</a>
           </div>
         </div>
@@ -181,7 +176,7 @@
   <footer class="hz-footer">
     <div class="hz-wrap">
       <div class="hz-footer__top">
-        <div class="hz-footer__mark">HoWz <em>Studios</em></div>
+        <div class="hz-footer__mark">HoWz Studios</div>
         <div class="hz-footer__links">
           <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">Behance</a>

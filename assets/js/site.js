@@ -16,7 +16,7 @@
   }
 
   var here = (location.pathname.split('/').pop() || 'index.html');
-  document.querySelectorAll('.hz-navlinks a[href], .hz-overlay__links a[href]').forEach(function (a) {
+  document.querySelectorAll('.hz-navlinks__list a[href], .hz-overlay__links a[href]').forEach(function (a) {
     var href = a.getAttribute('href').split('/').pop();
     if (href === here || (href === 'index.html' && here === '')) a.setAttribute('aria-current', 'page');
   });
@@ -35,18 +35,31 @@
     }
   }
 
-  /* Custom cursor */
-  var cursor = document.querySelector('.hz-cursor');
-  var cursorDot = document.querySelector('.hz-cursor-dot');
-  if (cursor && cursorDot && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    window.addEventListener('pointermove', function (e) {
-      cursorDot.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
-      cursor.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+  /* Loupe cursor — magnifies the exact patch of a .hz-frame image under the pointer */
+  var loupe = document.querySelector('.hz-loupe');
+  if (loupe && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var ZOOM = 2.4;
+    var activeFrame = null;
+
+    function moveLoupe(e) {
+      loupe.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+      if (!activeFrame) return;
+      var img = activeFrame.querySelector('img');
+      if (!img) return;
+      var r = activeFrame.getBoundingClientRect();
+      var x = ((e.clientX - r.left) / r.width) * 100;
+      var y = ((e.clientY - r.top) / r.height) * 100;
+      loupe.style.backgroundImage = 'url("' + img.currentSrc + '")';
+      loupe.style.backgroundSize = (r.width * ZOOM) + 'px ' + (r.height * ZOOM) + 'px';
+      loupe.style.backgroundPosition = (-((x / 100) * r.width * ZOOM - 75)) + 'px ' + (-((y / 100) * r.height * ZOOM - 75)) + 'px';
+    }
+
+    document.querySelectorAll('.hz-frame, .hz-work').forEach(function (frame) {
+      if (!frame.querySelector('img')) return;
+      frame.addEventListener('mouseenter', function () { activeFrame = frame; loupe.classList.add('is-active'); });
+      frame.addEventListener('mouseleave', function () { activeFrame = null; loupe.classList.remove('is-active'); });
     });
-    document.querySelectorAll('a, button').forEach(function (el) {
-      el.addEventListener('mouseenter', function () { document.body.classList.add('hz-cursor-hover'); });
-      el.addEventListener('mouseleave', function () { document.body.classList.remove('hz-cursor-hover'); });
-    });
+    window.addEventListener('pointermove', moveLoupe);
   }
 
   /* Filter pills (Work page) */
@@ -64,7 +77,7 @@
         item.style.display = match ? '' : 'none';
         if (match) shown++;
       });
-      if (countEl) countEl.textContent = shown + (shown === 1 ? ' piece' : ' pieces');
+      if (countEl) countEl.textContent = shown + (shown === 1 ? ' frame' : ' frames');
     }
 
     pills.forEach(function (pill) {

@@ -7,36 +7,38 @@
   <meta name="description" content="HoWz Studios work — real estate, pet, portrait, and ceremony photography, graphic design and branding from Behance, and film. Based in Central New York." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <div class="hz-grain" aria-hidden="true"></div>
-  <div class="hz-cursor" aria-hidden="true"></div>
-  <div class="hz-cursor-dot" aria-hidden="true"></div>
+  <div class="hz-regmarks" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+  <div class="hz-loupe" aria-hidden="true"></div>
 
   <nav class="hz-nav">
     <div class="hz-wrap hz-nav__inner">
-      <a class="hz-brand" href="index.html">HoWz <em>Studios</em></a>
+      <a class="hz-brand" href="index.html">
+        <span class="hz-brand__mark">HoWz Studios</span>
+        <span class="hz-brand__roll">Central NY</span>
+      </a>
       <div class="hz-navlinks">
-        <div class="hz-navlinks__pill">
-          <a href="index.html">Home</a>
+        <div class="hz-navlinks__list">
+          <a href="index.html">Index</a>
           <a href="work.html" aria-current="page">Work</a>
           <a href="studio.html">Studio</a>
         </div>
-        <a href="contact.html" class="hz-navlinks__cta">Start a Project</a>
+        <a href="contact.html" class="hz-navlinks__cta">Start a Job</a>
       </div>
       <button class="hz-menubtn" aria-expanded="false" aria-controls="hz-overlay">Menu</button>
     </div>
   </nav>
 
   <div class="hz-overlay" id="hz-overlay">
-    <button class="hz-overlay__close">Close ✕</button>
+    <button class="hz-overlay__close">Close</button>
     <div class="hz-overlay__links">
-      <a href="index.html">Home</a>
-      <a href="work.html">Work</a>
-      <a href="studio.html">Studio</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html">01<span>Index</span></a>
+      <a href="work.html">02<span>Work</span></a>
+      <a href="studio.html">03<span>Studio</span></a>
+      <a href="contact.html">04<span>Contact</span></a>
     </div>
     <div class="hz-overlay__foot">
       <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a>
@@ -49,9 +51,9 @@
   <main>
     <header class="hz-pagehero">
       <div class="hz-wrap">
-        <p class="hz-pagehero__eyebrow">The Work</p>
-        <h1 class="hz-pagehero__title">Design, photography, <em>branding &amp; film.</em></h1>
-        <p class="hz-pagehero__sub">Real estate, pet, portrait, and ceremony photography from a Yelp-claimed practice; graphic design and brand identity work from Behance; film still to come.</p>
+        <p class="hz-pagehero__eyebrow">The Full Sheet</p>
+        <h1 class="hz-pagehero__title">Every Frame on the Roll</h1>
+        <p class="hz-pagehero__sub">Real estate, pet, portrait, and ceremony photography from a Yelp-claimed practice; graphic design and brand identity work from Behance; film still developing.</p>
       </div>
     </header>
 
@@ -59,203 +61,212 @@
       <div class="hz-wrap">
         <div class="hz-section__head hz-rv" data-filter-group="#workgrid .hz-work" data-filter-count="#workCount">
           <div class="hz-filters">
-            <button class="hz-filter-pill is-active" data-filter="all">All Work</button>
+            <button class="hz-filter-pill is-active" data-filter="all">All</button>
             <button class="hz-filter-pill" data-filter="photography">Photography</button>
             <button class="hz-filter-pill" data-filter="design">Design</button>
             <button class="hz-filter-pill" data-filter="branding">Branding</button>
             <button class="hz-filter-pill" data-filter="cinema">Cinema</button>
           </div>
-          <div class="hz-filtercount" id="workCount" style="font-family:var(--mono);font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em">32 pieces</div>
+          <div id="workCount" style="font-family:var(--mono);font-size:10.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em">32 frames</div>
         </div>
 
         <div class="hz-workgrid hz-rv" id="workgrid">
 
-          <!-- Photography -->
           <a class="hz-work" data-tags="photography" href="assets/img/photography/raised-hand-worship.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">001</span>
             <img src="assets/img/photography/raised-hand-worship.jpg" alt="A worshipper with hand raised" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Worship</span><strong>Lifted</strong></div>
           </a>
           <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-orange-hat.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">002</span>
             <img src="assets/img/photography/portrait-orange-hat.jpg" alt="Portrait of a woman in an orange hat" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Sunday Best</strong></div>
           </a>
           <a class="hz-work" data-tags="photography" href="assets/img/photography/choir-red-robes.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">003</span>
             <img src="assets/img/photography/choir-red-robes.jpg" alt="Choir in red robes performing" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Ceremony</span><strong>Robes &amp; Rhythm</strong></div>
           </a>
 
-          <!-- Design -->
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">01</span>
+            <span class="hz-work__frame">FRM 01</span>
             <div><strong class="hz-work__title">SpaceMax</strong><p class="hz-work__desc">UI &amp; product design</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/child-profile-braids.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">004</span>
             <img src="assets/img/photography/child-profile-braids.jpg" alt="Profile portrait of a child with braids" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Golden Hour</strong></div>
           </a>
 
-          <!-- Branding -->
           <div class="hz-work hz-work--text" data-tags="branding">
-            <span class="hz-work__num">01</span>
+            <span class="hz-work__frame">FRM 01</span>
             <div><strong class="hz-work__title">Femshol</strong><p class="hz-work__desc">Logo &amp; mark design</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/mother-child-embrace.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">005</span>
             <img src="assets/img/photography/mother-child-embrace.jpg" alt="A mother embracing a child" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Candid</span><strong>Held</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">02</span>
+            <span class="hz-work__frame">FRM 02</span>
             <div><strong class="hz-work__title">Omowunmi Foundation</strong><p class="hz-work__desc">Flyer series &amp; Ramadan Kareem campaign</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/bw-raised-hands.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">006</span>
             <img src="assets/img/photography/bw-raised-hands.jpg" alt="Black and white photo of worshippers with raised hands" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Worship</span><strong>In One Accord</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="branding">
-            <span class="hz-work__num">02</span>
+            <span class="hz-work__frame">FRM 02</span>
             <div><strong class="hz-work__title">Pulse Technologies</strong><p class="hz-work__desc">Logo &amp; mark design</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/graduates-color-stoles.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">007</span>
             <img src="assets/img/photography/graduates-color-stoles.jpg" alt="Two graduates in colorful stoles" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Milestone</span><strong>Earned Stripes</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">03</span>
+            <span class="hz-work__frame">FRM 03</span>
             <div><strong class="hz-work__title">HoWz Party</strong><p class="hz-work__desc">Event graphics</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-blue-glasses.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">008</span>
             <img src="assets/img/photography/portrait-blue-glasses.jpg" alt="Portrait of a woman in blue" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Quiet Confidence</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="branding">
-            <span class="hz-work__num">03</span>
+            <span class="hz-work__frame">FRM 03</span>
             <div><strong class="hz-work__title">Joint Hands</strong><p class="hz-work__desc">Full brand identity</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/choir-pink-group.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">009</span>
             <img src="assets/img/photography/choir-pink-group.jpg" alt="Choir group dressed in pink" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Ceremony</span><strong>The Choir, in Pink</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">04</span>
+            <span class="hz-work__frame">FRM 04</span>
             <div><strong class="hz-work__title">Oma Fashion</strong><p class="hz-work__desc">Poster design</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/candid-two-men.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">010</span>
             <img src="assets/img/photography/candid-two-men.jpg" alt="Two men in a candid moment" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Candid</span><strong>Between Sets</strong></div>
           </a>
 
-          <div class="hz-work hz-work--soon" data-tags="cinema">
-            <div class="hz-work__stamp">Reel<br>Soon</div>
-            <div><strong class="hz-work__title" style="display:block;margin-top:16px">Event &amp; Ceremony Coverage</strong><p class="hz-work__desc">Full-service video coverage for services, weddings &amp; celebrations.</p></div>
+          <div class="hz-work hz-work--blank" data-tags="cinema">
+            <span class="hz-work__frame">FRM 01</span>
+            <div>
+              <div class="hz-work__title">Developing</div>
+              <p class="hz-work__desc">Event &amp; ceremony coverage — full-service video for services, weddings &amp; celebrations.</p>
+            </div>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-young-man-smile.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">011</span>
             <img src="assets/img/photography/portrait-young-man-smile.jpg" alt="Portrait of a smiling young man" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Ready</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">05</span>
+            <span class="hz-work__frame">FRM 05</span>
             <div><strong class="hz-work__title">Godly Parenting</strong><p class="hz-work__desc">Campaign design</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/worship-choir-color.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">012</span>
             <img src="assets/img/photography/worship-choir-color.jpg" alt="Colorful choir processional" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Ceremony</span><strong>The Processional</strong></div>
           </a>
 
-          <div class="hz-work hz-work--soon" data-tags="cinema">
-            <div class="hz-work__stamp">Reel<br>Soon</div>
-            <div><strong class="hz-work__title" style="display:block;margin-top:16px">Short-Form Social Edits</strong><p class="hz-work__desc">Recaps &amp; highlight cuts built for the feed.</p></div>
+          <div class="hz-work hz-work--blank" data-tags="cinema">
+            <span class="hz-work__frame">FRM 02</span>
+            <div>
+              <div class="hz-work__title">Developing</div>
+              <p class="hz-work__desc">Short-form social edits — recaps &amp; highlight cuts built for the feed.</p>
+            </div>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-purple-headwrap.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">013</span>
             <img src="assets/img/photography/portrait-purple-headwrap.jpg" alt="Portrait of a woman in a purple headwrap" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Grace, in White</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">06</span>
+            <span class="hz-work__frame">FRM 06</span>
             <div><strong class="hz-work__title">Love Xtended</strong><p class="hz-work__desc">Hangout event graphics</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/child-candid-green.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">014</span>
             <img src="assets/img/photography/child-candid-green.jpg" alt="Candid close-up portrait of a smiling child" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Unposed</strong></div>
           </a>
 
           <div class="hz-work hz-work--text" data-tags="design">
-            <span class="hz-work__num">07</span>
+            <span class="hz-work__frame">FRM 07</span>
             <div><strong class="hz-work__title">New Wave &amp; Flux</strong><p class="hz-work__desc">Mixtape cover art</p></div>
             <a class="hz-work__link" href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">View on Behance &nearr;</a>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/graduation-group-outdoor.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">015</span>
             <img src="assets/img/photography/graduation-group-outdoor.jpg" alt="Outdoor group graduation portrait" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Milestone</span><strong>Class Portrait</strong></div>
           </a>
 
-          <div class="hz-work hz-work--soon" data-tags="cinema">
-            <div class="hz-work__stamp">Reel<br>Soon</div>
-            <div><strong class="hz-work__title" style="display:block;margin-top:16px">Music Videos &amp; Visualizers</strong><p class="hz-work__desc">Performance footage for WealthDJ mixtapes.</p></div>
+          <div class="hz-work hz-work--blank" data-tags="cinema">
+            <span class="hz-work__frame">FRM 03</span>
+            <div>
+              <div class="hz-work__title">Developing</div>
+              <p class="hz-work__desc">Music videos &amp; visualizers for WealthDJ mixtapes.</p>
+            </div>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-orange-hat-book.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">016</span>
             <img src="assets/img/photography/portrait-orange-hat-book.jpg" alt="Portrait of a woman being presented a gift" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Portrait</span><strong>Presented</strong></div>
           </a>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/bw-group-dramatic.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">017</span>
             <img src="assets/img/photography/bw-group-dramatic.jpg" alt="Dramatic black and white group photo" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Ceremony</span><strong>Robed in Black &amp; White</strong></div>
           </a>
 
-          <div class="hz-work hz-work--soon" data-tags="cinema">
-            <div class="hz-work__stamp">Reel<br>Soon</div>
-            <div><strong class="hz-work__title" style="display:block;margin-top:16px">Documentary &amp; Story Film</strong><p class="hz-work__desc">Longer-form pieces, start to finish.</p></div>
+          <div class="hz-work hz-work--blank" data-tags="cinema">
+            <span class="hz-work__frame">FRM 04</span>
+            <div>
+              <div class="hz-work__title">Developing</div>
+              <p class="hz-work__desc">Documentary &amp; story film — longer-form pieces, start to finish.</p>
+            </div>
           </div>
 
           <a class="hz-work" data-tags="photography" href="assets/img/photography/candid-dance-movement.jpg" target="_blank" rel="noopener">
+            <span class="hz-work__num">018</span>
             <img src="assets/img/photography/candid-dance-movement.jpg" alt="A candid moment of movement mid-step" loading="lazy">
-            <div class="hz-work__veil" aria-hidden="true"></div>
             <div class="hz-work__cap"><span>Candid</span><strong>Mid-Step</strong></div>
           </a>
 
@@ -266,10 +277,10 @@
     <section class="hz-section" style="border-bottom:none">
       <div class="hz-wrap">
         <div class="hz-panel hz-rv">
-          <span class="hz-section__num">Book a Session</span>
-          <h2>A room worth <em>remembering?</em></h2>
+          <span class="hz-section__label">Book a Session</span>
+          <h2>A Room Worth Remembering?</h2>
           <p>Listing a house, showing off a pet, marking a milestone, launching a brand, or covering a ceremony — send the date and the occasion.</p>
-          <a class="hz-btn hz-btn--primary" href="contact.html">Start a Project</a>
+          <a class="hz-btn hz-btn--primary" href="contact.html">Start a Job</a>
         </div>
       </div>
     </section>
