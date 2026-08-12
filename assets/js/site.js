@@ -35,22 +35,51 @@
     }
   }
 
-  document.querySelectorAll('[data-filter-input]').forEach(function (input) {
-    var targetSel = input.getAttribute('data-filter-input');
+  /* Custom cursor */
+  var cursor = document.querySelector('.hz-cursor');
+  var cursorDot = document.querySelector('.hz-cursor-dot');
+  if (cursor && cursorDot && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    window.addEventListener('pointermove', function (e) {
+      cursorDot.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+      cursor.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+    });
+    document.querySelectorAll('a, button').forEach(function (el) {
+      el.addEventListener('mouseenter', function () { document.body.classList.add('hz-cursor-hover'); });
+      el.addEventListener('mouseleave', function () { document.body.classList.remove('hz-cursor-hover'); });
+    });
+  }
+
+  /* Filter pills (Work page) */
+  document.querySelectorAll('[data-filter-group]').forEach(function (group) {
+    var targetSel = group.getAttribute('data-filter-group');
     var items = Array.prototype.slice.call(document.querySelectorAll(targetSel));
-    var countEl = document.querySelector(input.getAttribute('data-filter-count') || '');
-    function apply() {
-      var q = input.value.trim().toLowerCase();
+    var countEl = document.querySelector(group.getAttribute('data-filter-count') || '');
+    var pills = Array.prototype.slice.call(group.querySelectorAll('.hz-filter-pill'));
+
+    function apply(tag) {
       var shown = 0;
       items.forEach(function (item) {
-        var text = (item.getAttribute('data-filter-text') || item.textContent).toLowerCase();
-        var match = !q || text.indexOf(q) !== -1;
+        var tags = (item.getAttribute('data-tags') || '').split(' ');
+        var match = tag === 'all' || tags.indexOf(tag) !== -1;
         item.style.display = match ? '' : 'none';
         if (match) shown++;
       });
-      if (countEl) countEl.textContent = shown + (shown === 1 ? ' frame' : ' frames');
+      if (countEl) countEl.textContent = shown + (shown === 1 ? ' piece' : ' pieces');
     }
-    input.addEventListener('input', apply);
-    apply();
+
+    pills.forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        pills.forEach(function (p) { p.classList.remove('is-active'); });
+        pill.classList.add('is-active');
+        apply(pill.getAttribute('data-filter'));
+      });
+    });
+
+    var params = new URLSearchParams(location.search);
+    var wanted = params.get('f');
+    var wantedPill = wanted && pills.filter(function (p) { return p.getAttribute('data-filter') === wanted; })[0];
+    var active = wantedPill || group.querySelector('.hz-filter-pill.is-active') || pills[0];
+    pills.forEach(function (p) { p.classList.toggle('is-active', p === active); });
+    apply(active ? active.getAttribute('data-filter') : 'all');
   });
 })();
