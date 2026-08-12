@@ -17,11 +17,13 @@
     <div class="hz-wrap hz-nav__inner">
       <a class="hz-brand" href="index.html">HoWz <em>Studios</em></a>
       <div class="hz-navlinks">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="design.html">Design</a>
-        <a href="photography.html">Photography</a>
-        <a href="branding.html">Branding</a>
-        <a href="cinema.html">Cinema</a>
+        <div class="hz-navlinks__pill">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="design.html">Design</a>
+          <a href="photography.html">Photography</a>
+          <a href="branding.html">Branding</a>
+          <a href="cinema.html">Cinema</a>
+        </div>
         <a href="contact.html" class="hz-navlinks__cta">Start a Project</a>
       </div>
       <button class="hz-menubtn" aria-expanded="false" aria-controls="hz-overlay">Menu</button>
@@ -47,15 +49,27 @@
   </div>
 
   <main>
-    <header class="hz-hero">
-      <div class="hz-wrap">
+    <header class="hz-hero hz-hero--cinematic">
+      <div class="hz-hero__bg" aria-hidden="true">
+        <img src="assets/img/photography/bw-raised-hands.jpg" alt="">
+      </div>
+      <div class="hz-hero__veil" aria-hidden="true"></div>
+
+      <div class="hz-wrap hz-hero__meta hz-rv">
+        <p>HoWz Studios works in graphic design, photography, branding, and film — one point of view, told across every medium.</p>
+        <p class="hz-hero__meta-right">Creative Space of Telling Stories</p>
+      </div>
+
+      <div class="hz-hero__center">
         <p class="hz-hero__eyebrow">Est. 2014 &middot; Central New York &middot; Worldwide</p>
-        <h1 class="hz-hero__title">Creative space for <em>telling stories.</em></h1>
-        <p class="hz-hero__sub">HoWz Studios works in graphic design, photography, branding, and film — one point of view, told across every medium. WealthDJ's sound lives in the same house.</p>
-        <div class="hz-hero__row">
-          <a class="hz-btn hz-btn--primary" href="contact.html">Start a Project</a>
-          <a class="hz-btn" href="photography.html">See the Work</a>
-        </div>
+        <h1 class="hz-hero__title">
+          <span style="display:block">Creative space for</span>
+          <span style="display:block"><span class="hz-shine">telling stories.</span></span>
+        </h1>
+        <a class="hz-btn hz-btn--primary" href="contact.html">
+          Start a Project
+          <span class="hz-btn__arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
     </header>
 
