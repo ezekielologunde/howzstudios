@@ -76,7 +76,8 @@ img { max-width: 100%; display: block; }
 /* ---------------- Nav (spec-sheet slate) ---------------- */
 .hz-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 300; background: rgba(228,222,204,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line-2); }
 .hz-nav__inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
-.hz-brand { display: flex; align-items: baseline; gap: 8px; }
+.hz-brand { display: flex; align-items: center; gap: 9px; }
+.hz-brand__logo { width: 24px; height: 24px; object-fit: cover; border-radius: 3px; }
 .hz-brand__mark { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.02em; color: var(--ink); text-transform: uppercase; }
 .hz-brand__roll { font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; color: var(--ink-faint); text-transform: uppercase; }
 .hz-navlinks { display: flex; align-items: center; gap: 22px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
