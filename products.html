@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | HoWz Studios</title>
+  <meta name="description" content="Products and platforms built by HoWz Studios: Preppa, Rowmio, Cyntraix, WealthDJ, XtremGospel and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/howz.css">
+  <link rel="stylesheet" href="assets/css/products.css">
+  <link rel="icon" href="assets/img/logo/favicon-256.jpg">
+</head>
+<body>
+  <div class="hz-regmarks" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
+  <div class="hz-loupe" aria-hidden="true"></div>
+
+  <nav class="hz-nav">
+    <div class="hz-wrap hz-nav__inner">
+      <a class="hz-brand" href="index.html">
+        <img class="hz-brand__logo" src="assets/img/logo/howzstudios-glyph.jpg" alt="">
+        <span class="hz-brand__mark">HoWz Studios</span>
+        <span class="hz-brand__roll">Creative Studio</span>
+      </a>
+      <div class="hz-navlinks">
+        <div class="hz-navlinks__list">
+          <a href="index.html">Index</a>
+          <a href="work.html">Work</a>
+          <a href="products.html" aria-current="page">Products</a>
+          <a href="studio.html">Studio</a>
+        </div>
+        <a href="contact.html" class="hz-navlinks__cta">Start a Job</a>
+      </div>
+      <button class="hz-menubtn" aria-expanded="false" aria-controls="hz-overlay">Menu</button>
+    </div>
+  </nav>
+
+  <div class="hz-overlay" id="hz-overlay">
+    <button class="hz-overlay__close">Close</button>
+    <div class="hz-overlay__links">
+      <a href="index.html">01<span>Index</span></a>
+      <a href="work.html">02<span>Work</span></a>
+      <a href="products.html">03<span>Products</span></a>
+      <a href="studio.html">04<span>Studio</span></a>
+      <a href="contact.html">05<span>Contact</span></a>
+    </div>
+    <div class="hz-overlay__foot">
+      <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">Behance</a>
+      <a href="https://audiomack.com/wealthdj" target="_blank" rel="noopener">WealthDJ</a>
+      <a href="mailto:howzstd@gmail.com">howzstd@gmail.com</a>
+    </div>
+  </div>
+
+  <main>
+    <header class="hz-pagehero">
+      <div class="hz-wrap">
+        <div class="hz-pagehero__eyebrow">Products &amp; platforms</div>
+        <h1 class="hz-pagehero__title">Designed. Built. Shipped.</h1>
+        <p class="hz-pagehero__sub">Beyond photography and brand work, HoWz Studios designs and builds software: a food marketplace, a learning platform, a cyber consultancy, and sites for music and ministry. Here is what exists today, and how far along each one is.</p>
+      </div>
+    </header>
+
+    <section class="hz-section--tight">
+      <div class="hz-wrap">
+
+        <article class="hz-prod hz-rv" id="preppa">
+          <div>
+            <span class="hz-prod__num">01</span>
+            <h2 class="hz-prod__title">Preppa</h2>
+            <p class="hz-prod__tag">A marketplace where verified home cooks sell meals to their neighbors.</p>
+            <p class="hz-prod__body">Customers browse meals, weekly plans, subscriptions and bookable food experiences; cooks apply, get verified, and run their own kitchen. Designed end to end: brand, product screens and the app itself, with web, iOS and Android from one codebase.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Launching soon</span>
+              <span class="hz-chip">Expo / React Native</span>
+              <span class="hz-chip">Supabase</span>
+              <span class="hz-chip">Stripe Connect</span>
+            </div>
+            <div class="hz-prod__links">
+              <a class="hz-btn hz-btn--sm hz-btn--primary" href="https://preppa.live" target="_blank" rel="noopener">preppa.live <span class="hz-btn__arrow">&rarr;</span></a>
+              <a class="hz-btn hz-btn--sm" href="https://app.preppa.live" target="_blank" rel="noopener">Open the app</a>
+            </div>
+          </div>
+          <figure class="hz-prod__media">
+            <img src="assets/img/products/preppa-brag.jpg" alt="Preppa launch graphic: somebody down your street is cooking tonight" loading="lazy">
+            <div class="hz-prod__media hz-prod__media--row">
+              <img src="assets/img/products/preppa-desktop.png" alt="Preppa web app home screen" loading="lazy">
+              <img src="assets/img/products/preppa-mobile.png" alt="Preppa mobile home screen" loading="lazy">
+            </div>
+          </figure>
+        </article>
+
+        <article class="hz-prod hz-rv" id="rowmio">
+          <div>
+            <span class="hz-prod__num">02</span>
+            <h2 class="hz-prod__title">Rowmio</h2>
+            <p class="hz-prod__tag">A student-first learning platform.</p>
+            <p class="hz-prod__body">Weekly units that open on Monday, auto-graded quizzes, Python that runs in the browser, and direct instructor feedback. Built with per-school data isolation, access control and a tamper-evident audit log from day one. The first course covers Python and machine learning.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Invite-only pilot</span>
+              <span class="hz-chip">Fastify API</span>
+              <span class="hz-chip">Postgres</span>
+              <span class="hz-chip">Row-level security</span>
+            </div>
+            <p class="hz-prod__note" style="margin-top:18px">Screens show demo content and a sample course.</p>
+          </div>
+          <figure class="hz-prod__media hz-prod__media--row">
+            <img src="assets/img/products/rowmio-lesson.webp" alt="Rowmio lesson screen (demo)" loading="lazy">
+            <img src="assets/img/products/rowmio-quiz.webp" alt="Rowmio quiz screen (demo)" loading="lazy">
+            <img src="assets/img/products/rowmio-week.webp" alt="Rowmio weekly unit screen (demo)" loading="lazy">
+            <img src="assets/img/products/rowmio-activity.webp" alt="Rowmio activity screen (demo)" loading="lazy">
+          </figure>
+        </article>
+
+        <article class="hz-prod hz-rv" id="cyntraix">
+          <div>
+            <span class="hz-prod__num">03</span>
+            <h2 class="hz-prod__title">Cyntraix</h2>
+            <p class="hz-prod__tag">Cybersecurity solutions with a &ldquo;Simple Sophistication&rdquo; brand.</p>
+            <p class="hz-prod__body">Brand, website and an interactive GRC copilot demo that maps policy clauses to security controls three different ways, with every citation verified in code rather than trusted.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Live</span>
+              <span class="hz-chip">Brand identity</span>
+              <span class="hz-chip">Static site</span>
+              <span class="hz-chip">Local AI model demo</span>
+            </div>
+            <div class="hz-prod__links">
+              <a class="hz-btn hz-btn--sm hz-btn--primary" href="https://cyntraix.com/" target="_blank" rel="noopener">cyntraix.com <span class="hz-btn__arrow">&rarr;</span></a>
+            </div>
+          </div>
+          <figure class="hz-prod__media">
+            <img src="assets/img/products/cyntraix-banner.png" alt="Cyntraix brand banner" loading="lazy">
+            <img src="assets/img/products/cyntraix-mark.png" alt="Cyntraix mark" loading="lazy" style="max-width:240px">
+          </figure>
+        </article>
+
+        <article class="hz-prod hz-rv" id="wealthdj">
+          <div>
+            <span class="hz-prod__num">04</span>
+            <h2 class="hz-prod__title">WealthDJ</h2>
+            <p class="hz-prod__tag">The home of an Afrogospel selector.</p>
+            <p class="hz-prod__body">A brand site and visual identity for DJ Wealth: mixtape cover art, photography, booking, and embedded players for new mixes.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Live</span>
+              <span class="hz-chip">Brand &amp; cover art</span>
+              <span class="hz-chip">Photography</span>
+            </div>
+            <div class="hz-prod__links">
+              <a class="hz-btn hz-btn--sm hz-btn--primary" href="https://audiomack.com/wealthdj" target="_blank" rel="noopener">Listen on Audiomack <span class="hz-btn__arrow">&rarr;</span></a>
+              <a class="hz-btn hz-btn--sm" href="https://soundcloud.com/wealthdj" target="_blank" rel="noopener">SoundCloud</a>
+            </div>
+          </div>
+          <figure class="hz-prod__media">
+            <img src="assets/img/products/wealthdj-booth.jpg" alt="DJ Wealth behind the decks" loading="lazy">
+            <img src="assets/img/products/wealthdj-banner.webp" alt="WealthDJ banner" loading="lazy">
+          </figure>
+        </article>
+
+        <article class="hz-prod hz-rv" id="xtremgospel">
+          <div>
+            <span class="hz-prod__num">05</span>
+            <h2 class="hz-prod__title">Xtrem Gospel</h2>
+            <p class="hz-prod__tag">A relaunch of an online gospel magazine.</p>
+            <p class="hz-prod__body">Video, podcast, devotionals, music and an e-magazine in one fast, content-driven site, with every section fed from simple data files so new issues ship without code changes.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Deployed</span>
+              <span class="hz-chip">Static multi-page</span>
+              <span class="hz-chip">JSON-driven content</span>
+            </div>
+            <div class="hz-prod__links">
+              <a class="hz-btn hz-btn--sm hz-btn--primary" href="https://xtremgospel.com/" target="_blank" rel="noopener">xtremgospel.com <span class="hz-btn__arrow">&rarr;</span></a>
+            </div>
+          </div>
+          <figure class="hz-prod__media">
+            <img src="assets/img/products/xtremgospel-badge.jpg" alt="Xtrem Gospel badge" loading="lazy">
+          </figure>
+        </article>
+
+        <article class="hz-prod hz-rv" id="cacna">
+          <div>
+            <span class="hz-prod__num">06</span>
+            <h2 class="hz-prod__title">CAC North America</h2>
+            <p class="hz-prod__tag">A church website with its own admin console.</p>
+            <p class="hz-prod__body">Events, blog, gallery, giving and store, prayer requests, testimonies and newsletter, with role-based admin tools and multi-language support, on a secure database with row-level access rules.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Live</span>
+              <span class="hz-chip">Next.js</span>
+              <span class="hz-chip">Supabase</span>
+              <span class="hz-chip">Stripe</span>
+            </div>
+            <div class="hz-prod__links">
+              <a class="hz-btn hz-btn--sm hz-btn--primary" href="https://cacna.cacsalvationcenter.org" target="_blank" rel="noopener">Visit the site <span class="hz-btn__arrow">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hz-prod hz-rv" id="khs">
+          <div>
+            <span class="hz-prod__num">07</span>
+            <h2 class="hz-prod__title">Health provider website</h2>
+            <p class="hz-prod__tag">A modern rebuild of a Maryland mental health provider&rsquo;s site.</p>
+            <p class="hz-prod__body">A fast, accessible site with a contact flow, built with Next.js, TypeScript and Tailwind. An offline administrative prototype for program billing was also designed, tested only with synthetic records.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Built</span>
+              <span class="hz-chip">Next.js</span>
+              <span class="hz-chip">TypeScript</span>
+              <span class="hz-chip">Tailwind</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="hz-prod hz-rv" id="next">
+          <div>
+            <span class="hz-prod__num">08</span>
+            <h2 class="hz-prod__title">In development</h2>
+            <p class="hz-prod__tag">A new matching app, still unnamed.</p>
+            <p class="hz-prod__body">A web and mobile app for people who want fewer, better introductions, designed with privacy and safety written into the architecture before the first screen was built.</p>
+            <div class="hz-prod__meta">
+              <span class="hz-chip hz-chip--status">Early build</span>
+              <span class="hz-chip">Next.js</span>
+              <span class="hz-chip">React Native</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="hz-section" style="border-bottom:none">
+      <div class="hz-wrap">
+        <div class="hz-panel hz-rv">
+          <span class="hz-section__label">Build with us</span>
+          <h2>Have an idea that needs a brand and a build?</h2>
+          <p>Photography, identity, product design and full builds, from one studio.</p>
+          <a class="hz-btn hz-btn--primary" href="contact.html">Start a Job</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hz-footer">
+    <div class="hz-wrap">
+      <div class="hz-footer__bottom">
+        <span>&copy; <span id="year"></span> HoWz Studios Creative &middot; Worldwide</span>
+        <span><a href="mailto:howzstd@gmail.com">howzstd@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/howz.js"></script>
+</body>
+</html>
