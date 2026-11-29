@@ -173,6 +173,38 @@
     sbox.addEventListener('pointerup', function (e) { if (sx !== null && Math.abs(e.clientX - sx) > 50) step(e.clientX < sx ? 1 : -1); sx = null; });
     dlg.addEventListener('close', function () { if (opener) opener.focus(); });
   }
+  /* Device mockups */
+  var mstage = $('.mock__stage');
+  if (mstage) {
+    var msets = $$('.mset', mstage), mtabs = $$('.mtab'), mdesc = $('#mdesc');
+    var measure = function () {
+      $$('.scr', mstage).forEach(function (sc) {
+        var im = $('img', sc); if (!im) return;
+        var d = Math.max(0, im.offsetHeight - sc.clientHeight), tt = Math.min(30, Math.max(7, d / 55)).toFixed(1) + 's';
+        im.style.setProperty('--pan', d); im.style.setProperty('--mt', tt);
+      });
+    };
+    $$('.scr img', mstage).forEach(function (im) { if (im.complete) measure(); else im.addEventListener('load', measure); });
+    window.addEventListener('resize', measure);
+    mtabs.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        mtabs.forEach(function (x, k) { x.setAttribute('aria-pressed', k === i); });
+        msets.forEach(function (s, k) { s.classList.toggle('is-on', k === i); });
+        mdesc.textContent = b.dataset.desc;
+        $$('.scr img', msets[i]).forEach(function (im) { im.style.animation = 'none'; void im.offsetWidth; im.style.animation = ''; });
+        measure();
+      });
+    });
+    if (!reduce && window.matchMedia('(hover: hover)').matches) {
+      mstage.addEventListener('pointermove', function (e) {
+        var b = mstage.getBoundingClientRect();
+        mstage.style.setProperty('--px', (((e.clientX - b.left) / b.width) - .5).toFixed(3));
+        mstage.style.setProperty('--py', (((e.clientY - b.top) / b.height) - .5).toFixed(3));
+      });
+      mstage.addEventListener('pointerleave', function () { mstage.style.setProperty('--px', 0); mstage.style.setProperty('--py', 0); });
+    }
+  }
+
   /* Copy address */
   var cp = $('#copy');
   if (cp) cp.addEventListener('click', function () {
