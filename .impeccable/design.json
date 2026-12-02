@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "title": "Design System: HoWz Studios",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "primary", "displayName": "Midnight Ink", "canonical": "#0B1220", "tonalRamp": ["#0B1220", "#1B2438", "#2C3750", "#434E69", "#66718A", "#8E98AE", "#BCC3D2", "#E3E6EE"] },
+      "amber": { "role": "secondary", "displayName": "Amber Leak", "canonical": "#FFB020", "tonalRamp": ["#5C3D00", "#8A5C00", "#B87800", "#E09400", "#FFB020", "#FFC759", "#FFDB94", "#FFEFCF"] },
+      "magenta": { "role": "secondary", "displayName": "Magenta Leak", "canonical": "#E5398B", "tonalRamp": ["#5A0F34", "#85174E", "#B02468", "#E5398B", "#EB62A4", "#F18CBE", "#F7B8D6", "#FCE0EE"] },
+      "ultramarine": { "role": "secondary", "displayName": "Ultramarine Leak", "canonical": "#3D4DF0", "tonalRamp": ["#10166B", "#1B2599", "#2937C8", "#3D4DF0", "#6471F4", "#8D97F7", "#B8BEFA", "#E1E4FD"] },
+      "ground": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#F7F8FB", "tonalRamp": ["#9EA3B0", "#B4B8C3", "#C8CBD5", "#D9DCE4", "#E6E8EE", "#EEF0F6", "#F3F4F9", "#F7F8FB"] },
+      "ink-3": { "role": "neutral", "displayName": "Slate Quiet", "canonical": "#596277", "tonalRamp": ["#1F2430", "#2F3645", "#3F4759", "#596277", "#747D91", "#959DAE", "#BAC0CC", "#DEE1E8"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Home hero h1 only; 700, tracking -0.045em." },
+      "headline": { "displayName": "Headline", "purpose": "Section h2." },
+      "title": { "displayName": "Title", "purpose": "h3 and card titles; scales larger for discipline rows and walkthrough steps." },
+      "body": { "displayName": "Body", "purpose": "Site copy at 17px, line-height 1.6." },
+      "lede": { "displayName": "Lede", "purpose": "Sentence under a hero or section head, max 56ch." },
+      "label": { "displayName": "Label (mono)", "purpose": "JetBrains Mono metadata: captions, counts, status, stack chips, notes." }
+    },
+    "shadows": [
+      { "name": "rest", "value": "0 1px 2px rgba(11,18,32,.06), 0 12px 32px -12px rgba(11,18,32,.18)", "purpose": "Cards, tiles, product images, image wells." },
+      { "name": "lift", "value": "0 2px 4px rgba(11,18,32,.06), 0 40px 80px -24px rgba(31,40,110,.35)", "purpose": "Hero frame, device, tiles while tilting." },
+      { "name": "solid-button", "value": "0 8px 24px -10px rgba(11,18,32,.6)", "purpose": "Solid button at rest; deepens to 0 14px 30px -10px on hover." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.2, .7, .2, 1)", "purpose": "The single easing for all transitions and reveals." },
+      { "name": "hover", "value": "0.25s to 0.35s", "purpose": "Button lift, arrow nudge, tile caption, row expansion." },
+      { "name": "reveal", "value": "0.8s, translateY(22px) to 0, staggered 0.06s in groups of four", "purpose": "Scroll reveal; class removed after the transition ends." },
+      { "name": "stage", "value": "0.9s crossfade, 5.2s per slide, 6s settle zoom", "purpose": "Hero stage showcase." },
+      { "name": "drift", "value": "22s to 30s ease-in-out alternate, translate 6vw 5vw, scale 1.12", "purpose": "Mesh blobs and CTA orb. Disabled at 900px and below and under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "collapse", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The one primary action per view.",
+      "html": "<a class=\"ds-btn-solid\" href=\"#\">Start a job <span class=\"ds-ar\" aria-hidden=\"true\">&rarr;</span></a>",
+      "css": ".ds-btn-solid { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; background: #0B1220; color: #fff; font: 600 15px 'Hanken Grotesk', system-ui, sans-serif; text-decoration: none; box-shadow: 0 8px 24px -10px rgba(11,18,32,.6); transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s cubic-bezier(.2,.7,.2,1); } .ds-btn-solid:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -10px rgba(11,18,32,.6); } .ds-btn-solid:focus-visible { outline: 2px solid #3D4DF0; outline-offset: 3px; } .ds-ar { transition: transform .25s cubic-bezier(.2,.7,.2,1); } .ds-btn-solid:hover .ds-ar { transform: translateX(4px); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action on the light ground; translucent white with blur.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">See the work</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; padding: 14px 22px; border-radius: 999px; border: 1px solid rgba(11,18,32,.10); background: rgba(255,255,255,.6); backdrop-filter: blur(8px); color: #0B1220; font: 600 15px 'Hanken Grotesk', system-ui, sans-serif; text-decoration: none; transition: transform .25s cubic-bezier(.2,.7,.2,1), background .25s; } .ds-btn-ghost:hover { background: #fff; transform: translateY(-2px); } .ds-btn-ghost:focus-visible { outline: 2px solid #3D4DF0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter Pill",
+      "kind": "chip",
+      "refersTo": "pill-filter",
+      "description": "Work-page category filter with mono count; fills ink when pressed.",
+      "html": "<button class=\"ds-pill\" aria-pressed=\"false\">Design<sup>13</sup></button> <button class=\"ds-pill\" aria-pressed=\"true\">Photography<sup>18</sup></button>",
+      "css": ".ds-pill { border: 1px solid rgba(11,18,32,.10); background: #fff; border-radius: 999px; padding: 9px 18px; font: 500 14px 'Hanken Grotesk', system-ui, sans-serif; color: #3B4457; cursor: pointer; transition: .2s; } .ds-pill:hover { border-color: #596277; } .ds-pill[aria-pressed='true'] { background: #0B1220; color: #fff; border-color: #0B1220; } .ds-pill sup { font: 400 10px 'JetBrains Mono', ui-monospace, monospace; margin-left: 4px; } .ds-pill:focus-visible { outline: 2px solid #3D4DF0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Honest product state: dot, mono label, currentColor border.",
+      "html": "<span class=\"ds-status ds-live\">Live</span> <span class=\"ds-status ds-soon\">Launching soon</span> <span class=\"ds-status ds-pilot\">Invite-only pilot</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 8px; font: 500 12px 'JetBrains Mono', ui-monospace, monospace; padding: 6px 12px; border-radius: 999px; border: 1px solid currentColor; } .ds-status::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; } .ds-live { color: #14724A; } .ds-soon { color: #8A5A0B; } .ds-pilot { color: #5442C7; }"
+    },
+    {
+      "name": "Work Tile",
+      "kind": "card",
+      "refersTo": "tile",
+      "description": "Image cell with soft shadow, hover zoom, and a caption that fades up.",
+      "html": "<div class=\"ds-tile\"><div class=\"ds-img\"></div><span class=\"ds-cap\"><span>Orange hat</span><em>Photography</em></span></div>",
+      "css": ".ds-tile { position: relative; width: 240px; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; background: linear-gradient(160deg, #FFB020, #E5398B 55%, #3D4DF0); box-shadow: 0 1px 2px rgba(11,18,32,.06), 0 12px 32px -12px rgba(11,18,32,.18); transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; } .ds-tile:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(11,18,32,.06), 0 40px 80px -24px rgba(31,40,110,.35); } .ds-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 16px 14px; color: #fff; background: linear-gradient(transparent, rgba(5,8,18,.72)); font: 600 15px 'Hanken Grotesk', system-ui, sans-serif; display: flex; justify-content: space-between; gap: 12px; transform: translateY(8px); opacity: 0; transition: .35s cubic-bezier(.2,.7,.2,1); } .ds-tile:hover .ds-cap { transform: none; opacity: 1; } .ds-cap em { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; font-style: normal; opacity: .8; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "button-solid",
+      "description": "Sticky bar with pill links and a solid Start a job button.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">HoWz<small>Studio</small></span><span class=\"ds-links\"><a aria-current=\"page\" href=\"#\">Home</a><a href=\"#\">Work</a><a href=\"#\">Products</a><a href=\"#\">Studio</a><a class=\"ds-go\" href=\"#\">Start a job</a></span></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 24px; background: rgba(247,248,251,.82); backdrop-filter: saturate(1.6) blur(16px); box-shadow: 0 1px 0 rgba(11,18,32,.10); font-family: 'Hanken Grotesk', system-ui, sans-serif; color: #0B1220; } .ds-brand { font-weight: 700; letter-spacing: -.03em; font-size: 22px; display: inline-flex; align-items: center; gap: 10px; } .ds-brand small { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; color: #596277; padding-left: 10px; border-left: 1px solid rgba(11,18,32,.10); letter-spacing: .04em; } .ds-links { display: flex; align-items: center; gap: 4px; } .ds-links a { padding: 8px 14px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #3B4457; text-decoration: none; transition: background .2s, color .2s; } .ds-links a:hover, .ds-links a[aria-current] { background: rgba(11,18,32,.06); color: #0B1220; } .ds-links a.ds-go { margin-left: 8px; padding: 10px 18px; background: #0B1220; color: #fff; font-weight: 600; font-size: 14px; } .ds-links a:focus-visible { outline: 2px solid #3D4DF0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Light-Leak CTA Panel",
+      "kind": "custom",
+      "refersTo": "cta-panel",
+      "description": "Closing panel on every page: navy, with a blurred gradient orb and one light button.",
+      "html": "<div class=\"ds-cta\"><h2>Have a job in mind?</h2><p>Tell me the job, the date and the feel you want.</p><a class=\"ds-light\" href=\"#\">Start a job &rarr;</a></div>",
+      "css": ".ds-cta { position: relative; border-radius: 32px; padding: 56px; background: #0B1220; color: #fff; overflow: hidden; isolation: isolate; font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-cta::before { content: ''; position: absolute; inset: -40% -20% auto auto; width: 70%; aspect-ratio: 1; background: linear-gradient(110deg, #FFB020, #E5398B 52%, #3D4DF0); filter: blur(70px); opacity: .55; z-index: -1; } .ds-cta h2 { margin: 0; max-width: 14ch; font-size: 44px; font-weight: 700; letter-spacing: -.03em; line-height: 1.04; } .ds-cta p { margin: 20px 0 28px; color: #9AA5BD; max-width: 46ch; } .ds-light { display: inline-flex; padding: 14px 22px; border-radius: 999px; background: #fff; color: #0B1220; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .25s cubic-bezier(.2,.7,.2,1); } .ds-light:hover { transform: translateY(-2px); } .ds-light:focus-visible { outline: 2px solid #FFB020; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lit Gallery",
+    "overview": "A cool, near-white room with navy ink on it, where the work is hung first and the interface stays quiet around it. The only color the chrome owns is a three-stop light-leak (amber, magenta, ultramarine) that appears as blurred drifting mesh behind the hero, as a glow inside the closing call-to-action panel, as the ring in the wordmark, and as the contact address. Mode is Persuade with Experience moments: crossfading hero stage, pointer tilt on tiles, sticky device walkthrough, discipline hover preview. Executive and pristine, Stripe-like in interaction: one easing curve, 2 to 4px hover lifts, state changes felt rather than announced.",
+    "keyCharacteristics": [
+      "Cool near-white ground, navy ink, white cards; dark navy sections for products and the CTA.",
+      "One light-leak gradient, reserved for mesh, CTA glow, wordmark ring and the contact address.",
+      "Hanken Grotesk at weight 700 with negative tracking for headings; JetBrains Mono for small metadata.",
+      "Pill controls, 18px cards, 26 to 32px hero frames and panels.",
+      "One easing curve, reveal-on-scroll, full prefers-reduced-motion fallback."
+    ],
+    "rules": [
+      { "name": "The Light-Leak Rule", "body": "Amber, magenta and ultramarine appear only as the shared gradient, never as flat fills, button colors, borders or icon colors. The one exception is ultramarine as the keyboard focus ring.", "section": "colors" },
+      { "name": "The Honest Status Rule", "body": "Product state is told in a status badge (dot, mono label, currentColor border) with the color tied to the state, never to brand taste.", "section": "colors" },
+      { "name": "The Tight Headline Rule", "body": "Headings are 700 with negative tracking and text-wrap: balance; body uses text-wrap: pretty. Never loosen heading tracking to fill space.", "section": "typography" },
+      { "name": "The Mono Is Metadata Rule", "body": "Mono carries facts (category, count, status, stack), never sentences or headings.", "section": "typography" },
+      { "name": "The Soft-Long-Shadow Rule", "body": "Shadows are large-blur with negative spread, tinted navy, and never offset hard. Depth comes from two stacked layers: a tight contact shadow and a long ambient one.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do let imagery lead: photographs, covers and screens at full strength on Cool Paper or Midnight Ink, with chrome kept neutral.",
+      "Do use the light-leak only in the four places it already lives: hero mesh (opacity .55, blurred 60px), CTA orb, wordmark ring, contact address.",
+      "Do use one easing, cubic-bezier(.2, .7, .2, 1), for every transition; 0.25 to 0.35s for hover, 0.6 to 0.9s for reveals.",
+      "Do end every page with the dark CTA panel pointing to the contact page, and keep \"Start a job\" in the nav.",
+      "Do state product status exactly with the status badge and add a note when screens are demo content.",
+      "Do honor prefers-reduced-motion (animations off, transitions near zero, reveals visible, no tilt) and keep the no-JS fallback visible.",
+      "Do keep secondary text at Slate Body or Slate Quiet on light and Moonlit Quiet on dark."
+    ],
+    "donts": [
+      "Don't use amber, magenta or ultramarine as flat fills, button backgrounds, borders or icon colors.",
+      "Don't use hard offset shadows; every shadow is soft, long and navy-tinted.",
+      "Don't use em dashes in any copy.",
+      "Don't enlarge or feature photographs of people beyond what the owner has published, and don't add location data.",
+      "Don't invent testimonials, pricing, clients or launch claims.",
+      "Don't introduce a third typeface or set mono at body length."
+    ]
+  }
+}

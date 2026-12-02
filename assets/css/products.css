@@ -1,0 +1,20 @@
+/* Products page. Uses the tokens from howz.css; adds only the product-card layout. */
+.hz-prod { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; padding: 56px 0; border-bottom: 1px solid var(--line-2); align-items: start; }
+.hz-prod:nth-of-type(even) .hz-prod__media { order: -1; }
+.hz-prod__num { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); display: block; margin-bottom: 12px; }
+.hz-prod__title { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 3.6vw, 44px); line-height: 1.02; text-transform: uppercase; color: var(--ink); }
+.hz-prod__tag { margin-top: 12px; font-size: 16px; color: var(--ink); max-width: 46ch; line-height: 1.5; }
+.hz-prod__body { margin-top: 14px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.7; max-width: 52ch; }
+.hz-prod__meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.hz-chip { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 5px 10px; border: 1px solid var(--line-2); color: var(--ink-soft); }
+.hz-chip--status { border-color: var(--cyan); color: var(--cyan); }
+.hz-prod__links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.hz-prod__media { display: grid; gap: 12px; }
+.hz-prod__media--row { grid-template-columns: 1fr 1fr; }
+.hz-prod__media img { width: 100%; height: auto; display: block; border: 1px solid var(--line-2); background: var(--card); }
+.hz-prod__media figcaption { font-family: var(--mono); font-size: 10.5px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: .05em; }
+.hz-prod__note { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); line-height: 1.6; border-left: 2px solid var(--safelight); padding-left: 12px; }
+@media (max-width: 820px) {
+  .hz-prod { grid-template-columns: 1fr; gap: 24px; padding: 40px 0; }
+  .hz-prod:nth-of-type(even) .hz-prod__media { order: 0; }
+}

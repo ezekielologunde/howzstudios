@@ -1,368 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Work — HoWz Studios</title>
-  <meta name="description" content="HoWz Studios work — real estate, pet, portrait, and ceremony photography, graphic design and branding from Behance, and film." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/howz.css">
-  <link rel="icon" href="assets/img/logo/favicon-256.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work | howzstudios</title>
+<meta name="description" content="Photography, design and branding by howzstudios. Filter the work and open any piece full size.">
+<meta name="theme-color" content="#F7F8FB">
+<meta property="og:title" content="Work | howzstudios">
+<meta property="og:description" content="Photography, design and branding by howzstudios. Filter the work and open any piece full size.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://howzstudios.pages.dev/">
+<meta property="og:image" content="https://howzstudios.pages.dev/assets/img/products/preppa-brag.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="assets/img/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/logo/favicon-256.jpg">
 </head>
 <body>
-  <div class="hz-regmarks" aria-hidden="true"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
-  <div class="hz-loupe" aria-hidden="true"></div>
-
-  <nav class="hz-nav">
-    <div class="hz-wrap hz-nav__inner">
-      <a class="hz-brand" href="index.html">
-        <img class="hz-brand__logo" src="assets/img/logo/howzstudios-glyph.jpg" alt="">
-        <span class="hz-brand__mark">HoWz Studios</span>
-        <span class="hz-brand__roll">Creative Studio</span>
-      </a>
-      <div class="hz-navlinks">
-        <div class="hz-navlinks__list">
-          <a href="index.html">Index</a>
-          <a href="work.html" aria-current="page">Work</a>
-          <a href="studio.html">Studio</a>
-        </div>
-        <a href="contact.html" class="hz-navlinks__cta">Start a Job</a>
-      </div>
-      <button class="hz-menubtn" aria-expanded="false" aria-controls="hz-overlay">Menu</button>
-    </div>
-  </nav>
-
-  <div class="hz-overlay" id="hz-overlay">
-    <button class="hz-overlay__close">Close</button>
-    <div class="hz-overlay__links">
-      <a href="index.html">01<span>Index</span></a>
-      <a href="work.html">02<span>Work</span></a>
-      <a href="studio.html">03<span>Studio</span></a>
-      <a href="contact.html">04<span>Contact</span></a>
-    </div>
-    <div class="hz-overlay__foot">
-      <a href="https://www.instagram.com/howzstudios/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.behance.net/tolaologunde" target="_blank" rel="noopener">Behance</a>
-      <a href="https://audiomack.com/wealthdj" target="_blank" rel="noopener">WealthDJ</a>
-      <a href="mailto:howzstd@gmail.com">howzstd@gmail.com</a>
-    </div>
-  </div>
-
-  <main>
-    <header class="hz-pagehero">
-      <div class="hz-wrap">
-        <p class="hz-pagehero__eyebrow">The Full Sheet</p>
-        <h1 class="hz-pagehero__title">Every Frame on the Roll</h1>
-        <p class="hz-pagehero__sub">Real estate, pet, portrait, and ceremony photography from a Yelp-claimed practice; graphic design and brand identity work from Behance; film still developing.</p>
-      </div>
-    </header>
-
-    <section class="hz-section" style="border-bottom:none">
-      <div class="hz-wrap">
-        <div class="hz-section__head hz-rv" data-filter-group="#workgrid .hz-work" data-filter-count="#workCount">
-          <div class="hz-filters">
-            <button class="hz-filter-pill is-active" data-filter="all">All</button>
-            <button class="hz-filter-pill" data-filter="photography">Photography</button>
-            <button class="hz-filter-pill" data-filter="design">Design</button>
-            <button class="hz-filter-pill" data-filter="branding">Branding</button>
-            <button class="hz-filter-pill" data-filter="cinema">Cinema</button>
-          </div>
-          <div id="workCount" style="font-family:var(--mono);font-size:10.5px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em">43 frames</div>
-        </div>
-
-        <div class="hz-workgrid hz-rv" id="workgrid">
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/raised-hand-worship.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">001</span>
-            <img src="assets/img/photography/raised-hand-worship.jpg" alt="A worshipper with hand raised" loading="lazy">
-            <div class="hz-work__cap"><span>Worship</span><strong>Lifted</strong></div>
-          </a>
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-orange-hat.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">002</span>
-            <img src="assets/img/photography/portrait-orange-hat.jpg" alt="Portrait of a woman in an orange hat" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Sunday Best</strong></div>
-          </a>
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/choir-red-robes.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">003</span>
-            <img src="assets/img/photography/choir-red-robes.jpg" alt="Choir in red robes performing" loading="lazy">
-            <div class="hz-work__cap"><span>Ceremony</span><strong>Robes &amp; Rhythm</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/spacemax-deck.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 01</span>
-            <img src="assets/img/design/spacemax-deck.jpg" alt="SpaceMax logo presentation deck" loading="lazy">
-            <div class="hz-work__cap"><span>UI &amp; Product</span><strong>SpaceMax</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/child-profile-braids.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">004</span>
-            <img src="assets/img/photography/child-profile-braids.jpg" alt="Profile portrait of a child with braids" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Golden Hour</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/femshol-logo.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 01</span>
-            <img src="assets/img/branding/femshol-logo.jpg" alt="Femshol Extreme Gospel Music International logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Femshol</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/mother-child-embrace.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">005</span>
-            <img src="assets/img/photography/mother-child-embrace.jpg" alt="A mother embracing a child" loading="lazy">
-            <div class="hz-work__cap"><span>Candid</span><strong>Held</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/omowunmi-ramadan-kareem.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 02</span>
-            <img src="assets/img/design/omowunmi-ramadan-kareem.jpg" alt="Omowunmi Foundation Ramadan Kareem campaign flyer" loading="lazy">
-            <div class="hz-work__cap"><span>Campaign</span><strong>Ramadan Kareem</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/bw-raised-hands.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">006</span>
-            <img src="assets/img/photography/bw-raised-hands.jpg" alt="Black and white photo of worshippers with raised hands" loading="lazy">
-            <div class="hz-work__cap"><span>Worship</span><strong>In One Accord</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/pulse-technologies-logo.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 02</span>
-            <img src="assets/img/branding/pulse-technologies-logo.jpg" alt="Pulse Technologies logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Pulse Technologies</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/graduates-color-stoles.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">007</span>
-            <img src="assets/img/photography/graduates-color-stoles.jpg" alt="Two graduates in colorful stoles" loading="lazy">
-            <div class="hz-work__cap"><span>Milestone</span><strong>Earned Stripes</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/howz-party-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 03</span>
-            <img src="assets/img/design/howz-party-mixtape.jpg" alt="HoWz Party mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Event Graphics</span><strong>HoWz Party</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-blue-glasses.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">008</span>
-            <img src="assets/img/photography/portrait-blue-glasses.jpg" alt="Portrait of a woman in blue" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Quiet Confidence</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/joint-hands-logo.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 03</span>
-            <img src="assets/img/branding/joint-hands-logo.jpg" alt="Joint Hands brand identity logo" loading="lazy">
-            <div class="hz-work__cap"><span>Brand Identity</span><strong>Joint Hands</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/choir-pink-group.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">009</span>
-            <img src="assets/img/photography/choir-pink-group.jpg" alt="Choir group dressed in pink" loading="lazy">
-            <div class="hz-work__cap"><span>Ceremony</span><strong>The Choir, in Pink</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/oma-fashion-poster.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 04</span>
-            <img src="assets/img/design/oma-fashion-poster.jpg" alt="Oma Fashion Palace poster" loading="lazy">
-            <div class="hz-work__cap"><span>Poster</span><strong>Oma Fashion Palace</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/candid-two-men.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">010</span>
-            <img src="assets/img/photography/candid-two-men.jpg" alt="Two men in a candid moment" loading="lazy">
-            <div class="hz-work__cap"><span>Candid</span><strong>Between Sets</strong></div>
-          </a>
-
-          <div class="hz-work hz-work--blank" data-tags="cinema">
-            <span class="hz-work__frame">FRM 01</span>
-            <div>
-              <div class="hz-work__title">Developing</div>
-              <p class="hz-work__desc">Event &amp; ceremony coverage — full-service video for services, weddings &amp; celebrations.</p>
-            </div>
-          </div>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-young-man-smile.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">011</span>
-            <img src="assets/img/photography/portrait-young-man-smile.jpg" alt="Portrait of a smiling young man" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Ready</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/havillah-fashion-house.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 04</span>
-            <img src="assets/img/branding/havillah-fashion-house.jpg" alt="Havillah Fashion House logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Havillah Fashion House</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/worship-choir-color.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">012</span>
-            <img src="assets/img/photography/worship-choir-color.jpg" alt="Colorful choir processional" loading="lazy">
-            <div class="hz-work__cap"><span>Ceremony</span><strong>The Processional</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/afro-jubilee-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 05</span>
-            <img src="assets/img/design/afro-jubilee-mixtape.jpg" alt="Afro Jubilee mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>Afro Jubilee</strong></div>
-          </a>
-
-          <div class="hz-work hz-work--blank" data-tags="cinema">
-            <span class="hz-work__frame">FRM 02</span>
-            <div>
-              <div class="hz-work__title">Developing</div>
-              <p class="hz-work__desc">Short-form social edits — recaps &amp; highlight cuts built for the feed.</p>
-            </div>
-          </div>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-purple-headwrap.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">013</span>
-            <img src="assets/img/photography/portrait-purple-headwrap.jpg" alt="Portrait of a woman in a purple headwrap" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Grace, in White</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/afrogospel-juice-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 06</span>
-            <img src="assets/img/design/afrogospel-juice-mixtape.jpg" alt="AfroGospel Juice mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>AfroGospel Juice</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/child-candid-green.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">014</span>
-            <img src="assets/img/photography/child-candid-green.jpg" alt="Candid close-up portrait of a smiling child" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Unposed</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/kollector-logo.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 05</span>
-            <img src="assets/img/branding/kollector-logo.jpg" alt="Kollector logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Kollector</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/best-of-frank-edwards.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 07</span>
-            <img src="assets/img/design/best-of-frank-edwards.jpg" alt="Best of Frank Edwards mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>Best of Frank Edwards</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/graduation-group-outdoor.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">015</span>
-            <img src="assets/img/photography/graduation-group-outdoor.jpg" alt="Outdoor group graduation portrait" loading="lazy">
-            <div class="hz-work__cap"><span>Milestone</span><strong>Class Portrait</strong></div>
-          </a>
-
-          <div class="hz-work hz-work--blank" data-tags="cinema">
-            <span class="hz-work__frame">FRM 03</span>
-            <div>
-              <div class="hz-work__title">Developing</div>
-              <p class="hz-work__desc">Music videos &amp; visualizers for WealthDJ mixtapes.</p>
-            </div>
-          </div>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/church-street-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 08</span>
-            <img src="assets/img/design/church-street-mixtape.jpg" alt="Church Street mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>Church Street</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/portrait-orange-hat-book.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">016</span>
-            <img src="assets/img/photography/portrait-orange-hat-book.jpg" alt="Portrait of a woman being presented a gift" loading="lazy">
-            <div class="hz-work__cap"><span>Portrait</span><strong>Presented</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/la-premium-logo.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 06</span>
-            <img src="assets/img/branding/la-premium-logo.jpg" alt="La Premium Musical International Company logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>La Premium</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/bw-group-dramatic.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">017</span>
-            <img src="assets/img/photography/bw-group-dramatic.jpg" alt="Dramatic black and white group photo" loading="lazy">
-            <div class="hz-work__cap"><span>Ceremony</span><strong>Robed in Black &amp; White</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/flux-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 09</span>
-            <img src="assets/img/design/flux-mixtape.jpg" alt="Flux mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>Flux</strong></div>
-          </a>
-
-          <div class="hz-work hz-work--blank" data-tags="cinema">
-            <span class="hz-work__frame">FRM 04</span>
-            <div>
-              <div class="hz-work__title">Developing</div>
-              <p class="hz-work__desc">Documentary &amp; story film — longer-form pieces, start to finish.</p>
-            </div>
-          </div>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/new-wave-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 10</span>
-            <img src="assets/img/design/new-wave-mixtape.jpg" alt="New Wave mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>New Wave</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="photography" href="assets/img/photography/candid-dance-movement.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">018</span>
-            <img src="assets/img/photography/candid-dance-movement.jpg" alt="A candid moment of movement mid-step" loading="lazy">
-            <div class="hz-work__cap"><span>Candid</span><strong>Mid-Step</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/iffys-touch.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 07</span>
-            <img src="assets/img/branding/iffys-touch.jpg" alt="Iffy's Touch logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Iffy's Touch</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/omowunmi-feeding-homeless.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 11</span>
-            <img src="assets/img/design/omowunmi-feeding-homeless.jpg" alt="Omowunmi Foundation Feeding the Homeless Kids campaign flyer" loading="lazy">
-            <div class="hz-work__cap"><span>Campaign</span><strong>Feeding the Homeless</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/winter-jamz-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 12</span>
-            <img src="assets/img/design/winter-jamz-mixtape.jpg" alt="Winter Jamz mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>Winter Jamz</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="branding" href="assets/img/branding/rainbow-global-tech.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 08</span>
-            <img src="assets/img/branding/rainbow-global-tech.jpg" alt="Rainbow Global Technology logo" loading="lazy">
-            <div class="hz-work__cap"><span>Logo &amp; Mark</span><strong>Rainbow Global Tech</strong></div>
-          </a>
-
-          <a class="hz-work" data-tags="design" href="assets/img/design/xi-mixtape.jpg" target="_blank" rel="noopener">
-            <span class="hz-work__num">FRM 13</span>
-            <img src="assets/img/design/xi-mixtape.jpg" alt="XI mixtape cover art" loading="lazy">
-            <div class="hz-work__cap"><span>Mixtape Art</span><strong>XI</strong></div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="hz-section" style="border-bottom:none">
-      <div class="hz-wrap">
-        <div class="hz-panel hz-rv">
-          <span class="hz-section__label">Book a Session</span>
-          <h2>A Room Worth Remembering?</h2>
-          <p>Listing a house, showing off a pet, marking a milestone, launching a brand, or covering a ceremony — send the date and the occasion.</p>
-          <a class="hz-btn hz-btn--primary" href="contact.html">Start a Job</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="hz-footer">
-    <div class="hz-wrap">
-      <div class="hz-footer__bottom">
-        <span>&copy; <span id="year"></span> HoWz Studios Creative &middot; Worldwide</span>
-        <span><a href="mailto:howzstd@gmail.com">howzstd@gmail.com</a></span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/js/howz.js"></script>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav__in">
+<a class="brand" href="index.html" aria-label="howzstudios, home"><span class="brand__b" aria-hidden="true"><i class="o"></i></span><span class="brand__t" aria-hidden="true">howzstudios</span></a>
+<button class="burger" aria-expanded="false" aria-controls="links">Menu</button>
+<nav class="links" id="links" aria-label="Primary"><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="products.html">Products</a><a href="studio.html">Studio</a><a class="btn btn--solid" href="contact.html">Start a job</a></nav>
+</div></header>
+<main id="main">
+<section class="phero"><div class="wrap"><h1 class="rv">The work.</h1><p class="lede rv">Photography, design and branding. Filter by discipline, open any piece, and use the arrow keys to move through them.</p></div></section>
+<section class="sec" style="padding-top:24px"><div class="wrap"><div class="filters" role="group" aria-label="Filter work"><button class="pill" data-f="all" aria-pressed="true">All<sup>39</sup></button><button class="pill" data-f="photo" aria-pressed="false">Photography<sup>18</sup></button><button class="pill" data-f="design" aria-pressed="false">Design<sup>13</sup></button><button class="pill" data-f="brand" aria-pressed="false">Branding<sup>8</sup></button></div>
+<div class="wgrid"><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Group portrait, black and white, Photography" data-cat="photo" data-title="Group portrait, black and white" data-kind="Photography" data-alt="Dramatic black and white group portrait"><img src="assets/img/photography/bw-group-dramatic.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Group portrait, black and white</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:6" data-o="l" data-lb aria-haspopup="dialog" aria-label="Raised hands, Photography" data-cat="photo" data-title="Raised hands" data-kind="Photography" data-alt="Black and white photograph of raised hands in worship"><img src="assets/img/photography/bw-raised-hands.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Raised hands</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Movement, Photography" data-cat="photo" data-title="Movement" data-kind="Photography" data-alt="Candid photograph of dancers in motion"><img src="assets/img/photography/candid-dance-movement.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Movement</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Two friends, Photography" data-cat="photo" data-title="Two friends" data-kind="Photography" data-alt="Candid portrait of two men laughing together"><img src="assets/img/photography/candid-two-men.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Two friends</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:5" data-o="l" data-lb aria-haspopup="dialog" aria-label="Green, Photography" data-cat="photo" data-title="Green" data-kind="Photography" data-alt="Candid portrait of a child in green"><img src="assets/img/photography/child-candid-green.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Green</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:7" data-o="l" data-lb aria-haspopup="dialog" aria-label="Profile, Photography" data-cat="photo" data-title="Profile" data-kind="Photography" data-alt="Profile portrait of a child with braids"><img src="assets/img/photography/child-profile-braids.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Profile</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:6" data-o="l" data-lb aria-haspopup="dialog" aria-label="Choir in pink, Photography" data-cat="photo" data-title="Choir in pink" data-kind="Photography" data-alt="Choir members in pink robes"><img src="assets/img/photography/choir-pink-group.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Choir in pink</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:6" data-o="l" data-lb aria-haspopup="dialog" aria-label="Choir in red, Photography" data-cat="photo" data-title="Choir in red" data-kind="Photography" data-alt="Choir members in red robes"><img src="assets/img/photography/choir-red-robes.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Choir in red</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Graduates, Photography" data-cat="photo" data-title="Graduates" data-kind="Photography" data-alt="Graduates wearing colored stoles"><img src="assets/img/photography/graduates-color-stoles.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Graduates</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:5" data-o="l" data-lb aria-haspopup="dialog" aria-label="Graduation day, Photography" data-cat="photo" data-title="Graduation day" data-kind="Photography" data-alt="Graduation group photographed outdoors"><img src="assets/img/photography/graduation-group-outdoor.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Graduation day</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1199/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Embrace, Photography" data-cat="photo" data-title="Embrace" data-kind="Photography" data-alt="A mother embracing her child"><img src="assets/img/photography/mother-child-embrace.jpg" alt="" width="1199" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Embrace</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1199/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Blue glasses, Photography" data-cat="photo" data-title="Blue glasses" data-kind="Photography" data-alt="Portrait of a person in blue glasses"><img src="assets/img/photography/portrait-blue-glasses.jpg" alt="" width="1199" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Blue glasses</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:7" data-o="l" data-lb aria-haspopup="dialog" aria-label="Orange hat, Photography" data-cat="photo" data-title="Orange hat" data-kind="Photography" data-alt="Portrait of a person in an orange hat"><img src="assets/img/photography/portrait-orange-hat.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Orange hat</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Orange hat and book, Photography" data-cat="photo" data-title="Orange hat and book" data-kind="Photography" data-alt="Portrait of a person in an orange hat holding a book"><img src="assets/img/photography/portrait-orange-hat-book.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Orange hat and book</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1199/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Purple headwrap, Photography" data-cat="photo" data-title="Purple headwrap" data-kind="Photography" data-alt="Portrait of a woman in a purple headwrap"><img src="assets/img/photography/portrait-purple-headwrap.jpg" alt="" width="1199" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Purple headwrap</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1199/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Smile, Photography" data-cat="photo" data-title="Smile" data-kind="Photography" data-alt="Portrait of a smiling young man"><img src="assets/img/photography/portrait-young-man-smile.jpg" alt="" width="1199" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Smile</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1200;--s:6" data-o="l" data-lb aria-haspopup="dialog" aria-label="Worship, Photography" data-cat="photo" data-title="Worship" data-kind="Photography" data-alt="A raised hand in worship"><img src="assets/img/photography/raised-hand-worship.jpg" alt="" width="1800" height="1200" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Worship</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1200/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Choir in color, Photography" data-cat="photo" data-title="Choir in color" data-kind="Photography" data-alt="Worship choir in vivid color"><img src="assets/img/photography/worship-choir-color.jpg" alt="" width="1200" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Choir in color</span><em>Photography</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Afrogospel Juice, Design" data-cat="design" data-title="Afrogospel Juice" data-kind="Design" data-alt="Afrogospel Juice mixtape cover"><img src="assets/img/design/afrogospel-juice-mixtape.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Afrogospel Juice</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:640/640;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="Afro Jubilee, Design" data-cat="design" data-title="Afro Jubilee" data-kind="Design" data-alt="Afro Jubilee mixtape cover"><img src="assets/img/design/afro-jubilee-mixtape.jpg" alt="" width="640" height="640" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Afro Jubilee</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:900/900;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="Best of Frank Edwards, Design" data-cat="design" data-title="Best of Frank Edwards" data-kind="Design" data-alt="Best of Frank Edwards mixtape cover"><img src="assets/img/design/best-of-frank-edwards.jpg" alt="" width="900" height="900" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Best of Frank Edwards</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1459/1800;--s:3" data-o="p" data-lb aria-haspopup="dialog" aria-label="Church Street, Design" data-cat="design" data-title="Church Street" data-kind="Design" data-alt="Church Street mixtape cover"><img src="assets/img/design/church-street-mixtape.jpg" alt="" width="1459" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Church Street</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Flux, Design" data-cat="design" data-title="Flux" data-kind="Design" data-alt="Flux mixtape cover"><img src="assets/img/design/flux-mixtape.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Flux</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="HoWz Party, Design" data-cat="design" data-title="HoWz Party" data-kind="Design" data-alt="HoWz Party mixtape cover"><img src="assets/img/design/howz-party-mixtape.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>HoWz Party</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="New Wave, Design" data-cat="design" data-title="New Wave" data-kind="Design" data-alt="New Wave mixtape cover"><img src="assets/img/design/new-wave-mixtape.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>New Wave</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="OMA Fashion, Design" data-cat="design" data-title="OMA Fashion" data-kind="Design" data-alt="OMA fashion poster"><img src="assets/img/design/oma-fashion-poster.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>OMA Fashion</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="Feeding the homeless, Design" data-cat="design" data-title="Feeding the homeless" data-kind="Design" data-alt="Outreach flyer for a feeding program"><img src="assets/img/design/omowunmi-feeding-homeless.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Feeding the homeless</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="Ramadan Kareem, Design" data-cat="design" data-title="Ramadan Kareem" data-kind="Design" data-alt="Ramadan Kareem greeting design"><img src="assets/img/design/omowunmi-ramadan-kareem.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Ramadan Kareem</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1092/1800;--s:4" data-o="p" data-lb aria-haspopup="dialog" aria-label="Spacemax deck, Design" data-cat="design" data-title="Spacemax deck" data-kind="Design" data-alt="Spacemax presentation deck cover"><img src="assets/img/design/spacemax-deck.jpg" alt="" width="1092" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Spacemax deck</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1080/1080;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Winter Jamz, Design" data-cat="design" data-title="Winter Jamz" data-kind="Design" data-alt="Winter Jamz mixtape cover"><img src="assets/img/design/winter-jamz-mixtape.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Winter Jamz</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1500/1500;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="Superstars XI, Design" data-cat="design" data-title="Superstars XI" data-kind="Design" data-alt="Superstars XI mixtape cover"><img src="assets/img/design/xi-mixtape.jpg" alt="" width="1500" height="1500" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Superstars XI</span><em>Design</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="Femshol, Branding" data-cat="brand" data-title="Femshol" data-kind="Branding" data-alt="Femshol logo"><img src="assets/img/branding/femshol-logo.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Femshol</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Havillah Fashion House, Branding" data-cat="brand" data-title="Havillah Fashion House" data-kind="Branding" data-alt="Havillah Fashion House identity"><img src="assets/img/branding/havillah-fashion-house.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Havillah Fashion House</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1764;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="Iffy&#x27;s Touch, Branding" data-cat="brand" data-title="Iffy&#x27;s Touch" data-kind="Branding" data-alt="Iffy&#x27;s Touch logo"><img src="assets/img/branding/iffys-touch.jpg" alt="" width="1800" height="1764" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Iffy&#x27;s Touch</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="Joint Hands, Branding" data-cat="brand" data-title="Joint Hands" data-kind="Branding" data-alt="Joint Hands logo"><img src="assets/img/branding/joint-hands-logo.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Joint Hands</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Kollector, Branding" data-cat="brand" data-title="Kollector" data-kind="Branding" data-alt="Kollector logo"><img src="assets/img/branding/kollector-logo.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Kollector</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1323/1225;--s:3" data-o="s" data-lb aria-haspopup="dialog" aria-label="LA Premium, Branding" data-cat="brand" data-title="LA Premium" data-kind="Branding" data-alt="LA Premium logo"><img src="assets/img/branding/la-premium-logo.jpg" alt="" width="1323" height="1225" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>LA Premium</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:5" data-o="s" data-lb aria-haspopup="dialog" aria-label="Pulse Technologies, Branding" data-cat="brand" data-title="Pulse Technologies" data-kind="Branding" data-alt="Pulse Technologies identity"><img src="assets/img/branding/pulse-technologies-logo.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Pulse Technologies</span><em>Branding</em></span></button><button type="button" class="tile" style="aspect-ratio:1800/1800;--s:4" data-o="s" data-lb aria-haspopup="dialog" aria-label="Rainbow Global Technology, Branding" data-cat="brand" data-title="Rainbow Global Technology" data-kind="Branding" data-alt="Rainbow Global Technology logo"><img src="assets/img/branding/rainbow-global-tech.jpg" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span class="cap" aria-hidden="true"><span>Rainbow Global Technology</span><em>Branding</em></span></button></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta rv"><h2>Want something like this?</h2><p>Tell me the job, the date and the feel you want.</p><a class="btn btn--light" href="contact.html">Start a job <span class="ar" aria-hidden="true">&rarr;</span></a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap foot__in">
+<div>&copy; <span id="yr">2026</span> howzstudios. Working worldwide.</div>
+<nav aria-label="Elsewhere"><a href="https://www.instagram.com/howzstudios/" rel="noopener">Instagram</a><a href="https://www.behance.net/tolaologunde" rel="noopener">Behance</a><a href="https://dribbble.com/tolaologunde" rel="noopener">Dribbble</a><a href="https://audiomack.com/wealthdj" rel="noopener">WealthDJ</a><a href="mailto:howzstd@gmail.com">howzstd@gmail.com</a></nav>
+</div><div class="foot__big" aria-hidden="true">howzstudios</div></footer>
+<dialog class="lb" aria-label="Image viewer"><div class="lb__in"><button class="lb__x" type="button">Close</button><div class="lb__img"><img alt=""></div><div class="lb__bar"><div><b class="lb__t"></b> <span class="lb__k"></span></div><div><button class="lb__p" type="button" aria-label="Previous">Prev</button> <button class="lb__n" type="button" aria-label="Next">Next</button></div></div></div></dialog>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<script src="assets/js/site.js"></script>
+</body></html>
